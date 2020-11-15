@@ -1,6 +1,6 @@
 <h1 align="center" >Welcome to PDFing wiki!</h1>
 
-<h2><a name="step1">Tutorials</a></h3>
+<h2><a name="step1">Tutorials</a></h2>
 <ul>
   <li><A href="#step1">Installing Node.js and Betfair Sports API</A><BR/></li>
 </ul>
