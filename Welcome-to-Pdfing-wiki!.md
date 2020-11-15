@@ -1,7 +1,3 @@
-<h1 align="center" ><a name="step1">Welcome to Pdfing wiki!</a></h1>
-
-
-
 * <A href="#step1">Installing Node.js and Betfair Sports API</A><BR/>
 
 
