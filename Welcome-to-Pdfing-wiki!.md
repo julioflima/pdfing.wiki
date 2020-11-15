@@ -3,13 +3,13 @@
 
 <h3><a name="step1">Issue on Docker or Linux?</a><h3>
 
-### On Docker
+#### On Docker
 Before build the docker:
 1. Add to Dockerfile, `ENV OPENSSL_CONF=/etc/ssl/ `.
 2. And build the docker image. 
 
 
-### On Linux
+#### On Linux
 1. Open to `~/` typing at terminal:  `cd ~/`. 
 2. Open to `.bashrc` in using `nano`, typing at terminal:  `nano .bashrc`.
 > If `nano` is not installed, install it typing at terminal:  `sudo apt-get install nano`. 
