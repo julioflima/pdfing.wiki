@@ -1,11 +1,11 @@
-<h1 align="center" >Welcome to PDFing wiki!<h1>
+<h1 align="center" >Welcome to PDFing wiki!</h1>
 
 
 
 * <A href="#step1">Installing Node.js and Betfair Sports API</A><BR/>
 
 
-<h3><a name="step1">Issue on Docker or Linux?</a><h3>
+<h3><a name="step1">Issue on Docker or Linux?</a></h3>
 
 #### On Docker
 Before build the docker:
